@@ -53,3 +53,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+#input file
+input.txt
+
+#bin
+bin
