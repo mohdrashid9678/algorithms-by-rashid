@@ -1,9 +1,9 @@
-#include <iostream>
-#include <vector>
-
+#include<bits/stdc++.h>
 using namespace std;
+
 using vi = vector<int>;
 const int MOD=1e9+7;
+
 int dfs(int i, int j, int n, vector<vector<char>> &grid, vector<vector<int>> & memo){
     if(i >=n || j >=n || grid[i][j]=='*'){
         return 0;

@@ -1,8 +1,6 @@
-#include <iostream>
-#include <vector>
-#include <algorithm>
-
+#include<bits/stdc++.h>
 using namespace std;
+
 using vi = vector<int>;
 const int MOD = 1e9 + 7;
 

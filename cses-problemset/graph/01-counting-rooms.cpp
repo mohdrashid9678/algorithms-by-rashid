@@ -1,7 +1,6 @@
-#include <iostream>
-#include <vector>
-
+#include<bits/stdc++.h>
 using namespace std;
+
 using vi = vector<int>;
 
 vi dr = {1, -1, 0 ,0};

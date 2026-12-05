@@ -1,7 +1,6 @@
-#include<iostream>
-#include <vector>
-
+#include<bits/stdc++.h>
 using namespace std;
+
 using vi = vector<int>;
 
 // We can solve it using dp but the greedy is the most optimal solution

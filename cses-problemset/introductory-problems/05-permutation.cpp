@@ -1,12 +1,11 @@
-#include <iostream>
+#include<bits/stdc++.h>
 using namespace std;
 
 int main()
 {
     int n;
     cin >> n;
-
-    // A permutation is called beautifull if no two adjacent have difference of 1 or less. Print any beautiful permutation of size n. If no such permutation exists, print -1.
+    
     if (n == 1)
     {
         cout << 1 << "\n";

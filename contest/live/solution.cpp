@@ -1,14 +1,5 @@
-#include <iostream>
-#include <vector>
-#include<algorithm>
-#include<string>
-
-#define ll long long;
-
+#include<bits/stdc++.h>
 using namespace std;
-using vi = vector<int>;
-using vl = vector<long>;
-using vll = vector<long long>;
 
 void solve() {
     

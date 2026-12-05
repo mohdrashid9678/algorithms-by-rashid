@@ -1,11 +1,8 @@
-#include <iostream>
-#include <vector>
-#include <algorithm>
-
+#include<bits/stdc++.h>
 using namespace std;
-using vi = vector<int>;
 
-const int INF = 1e9;
+using vi = vector<int>;
+const int INF = 1e9+9;
 
 int main() {
     ios_base::sync_with_stdio(false);

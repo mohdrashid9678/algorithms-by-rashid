@@ -1,8 +1,4 @@
-#include <iostream>
-#include <vector>
-#include <queue>
-#include <algorithm>
-
+#include<bits/stdc++.h>
 using namespace std;
 
 void bfs(int start, int target, int n, const vector<vector<int>>& adj) {
